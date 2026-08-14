@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="OnlineShoppingApi.Tests/OnlineShoppingApi.Tests.csproj" Id="bc852917-7a34-44d0-b866-4efb130c1aed" />
+  <Project Path="OnlineShoppingApi/OnlineShoppingApi.csproj" />
+</Solution>
